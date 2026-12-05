@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.5.16",
+  "versionCode": 36,
+  "versionName": "1.6.0",
   "apkUrl": "https://github.com/OBAX-NET/tuber-updates/releases/download/v1.5.16/TUBER.apk",
-  "sha256": "661df6cb2c3d95c8ba454f0ce4f6a6503f8671bc0238e6edcbf186db1392f08d",
-  "notes": "Version 1.5.16 release"
+  "sha256": "2bf3a943d82c9b8808490cac56e7193c24d958b33aaea30b564de66970104371",
+  "notes": "Version 1.6.0 release"
 }
